@@ -1,0 +1,20 @@
+{
+  "n_features": 6,
+  "feature_names": [
+    "top_x",
+    "top_y",
+    "fridge_center_x",
+    "fridge_center_y",
+    "fridge_width",
+    "fridge_height"
+  ],
+  "feature_indices": [
+    0,
+    1,
+    8,
+    9,
+    6,
+    7
+  ],
+  "original_n_features": 10
+}

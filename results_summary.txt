@@ -1,0 +1,60 @@
+COORDINATE MAPPING - MODEL COMPARISON
+================================================================================
+
+Input Features (6):
+  - Top view: x, y (2 features)
+  - BBox: center_x, center_y, width, height (4 features)
+
+Output: door2_x, door2_y (2 coordinates)
+
+--------------------------------------------------------------------------------
+
+Baseline MLP
+  Train MAE: 518.72 px
+  Val MAE: 86.58 px (x: 108.67, y: 64.50)
+  Val RMSE: 153.28 px
+
+Improved MLP (BN+LeakyReLU)
+  Train MAE: 531.31 px
+  Val MAE: 93.89 px (x: 114.61, y: 73.17)
+  Val RMSE: 159.87 px
+
+ResNet (2 blocks)
+  Train MAE: 522.19 px
+  Val MAE: 84.61 px (x: 108.65, y: 60.57)
+  Val RMSE: 140.67 px
+
+Attention Model
+  Train MAE: 531.11 px
+  Val MAE: 93.04 px (x: 118.07, y: 68.01)
+  Val RMSE: 156.02 px
+
+Homography
+  Train MAE: 218.91 px
+  Val MAE: 208.32 px (x: 229.11, y: 187.54)
+  Val RMSE: 312.99 px
+
+Affine Transform
+  Train MAE: 264.98 px
+  Val MAE: 258.96 px (x: 296.31, y: 221.60)
+  Val RMSE: 360.53 px
+
+Linear Regression
+  Train MAE: 239.46 px
+  Val MAE: 227.49 px (x: 285.65, y: 169.32)
+  Val RMSE: 335.24 px
+
+Polynomial Regression (degree=2)
+  Train MAE: 130.57 px
+  Val MAE: 118.50 px (x: 143.50, y: 93.51)
+  Val RMSE: 190.67 px
+
+Polynomial Regression (degree=3)
+  Train MAE: 109.18 px
+  Val MAE: 98.71 px (x: 122.04, y: 75.38)
+  Val RMSE: 167.82 px
+
+
+================================================================================
+BEST MODEL: ResNet (2 blocks)
+Validation MAE: 84.61 pixels

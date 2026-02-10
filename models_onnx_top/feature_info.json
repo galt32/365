@@ -1,0 +1,26 @@
+{
+  "n_features": 6,
+  "feature_names": [
+    "top_x",
+    "top_y",
+    "fridge_center_x",
+    "fridge_center_y",
+    "fridge_width",
+    "fridge_height"
+  ],
+  "feature_indices": [
+    0,
+    1,
+    8,
+    9,
+    6,
+    7
+  ],
+  "original_n_features": 10,
+  "normalization": {
+    "method": "divide_by_image_dimensions",
+    "width": 3200,
+    "height": 1800,
+    "note": "x-columns divided by width, y-columns divided by height"
+  }
+}

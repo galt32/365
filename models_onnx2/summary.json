@@ -1,0 +1,65 @@
+{
+  "model": "CoordTransformNet",
+  "architecture": "Dual-branch with FiLM conditioning (6 features)",
+  "features": {
+    "n_features": 6,
+    "feature_names": [
+      "top_x",
+      "top_y",
+      "fridge_center_x",
+      "fridge_center_y",
+      "fridge_width",
+      "fridge_height"
+    ]
+  },
+  "training": {
+    "epochs_trained": 222,
+    "final_train_loss": 0.0011346308850025868,
+    "final_val_loss": 0.0024765620473772287,
+    "best_val_loss": 0.0023369824048131704
+  },
+  "metrics": {
+    "train": {
+      "mse": 0.0007632805500179529,
+      "mae": 0.018811482936143875,
+      "rmse": 0.027627532463431345,
+      "r2": 0.9793423414230347,
+      "pixel_error_mean": 77.69674682617188,
+      "pixel_error_std": 69.0509033203125,
+      "pixel_error_median": 59.71552658081055,
+      "pixel_error_90th": 157.7786407470703,
+      "pixel_error_max": 835.672607421875
+    },
+    "val": {
+      "mse": 0.0023369824048131704,
+      "mae": 0.027687057852745056,
+      "rmse": 0.04834234587618986,
+      "r2": 0.935308039188385,
+      "pixel_error_mean": 111.36006164550781,
+      "pixel_error_std": 134.026611328125,
+      "pixel_error_median": 73.90522766113281,
+      "pixel_error_90th": 221.1778106689453,
+      "pixel_error_max": 914.5039672851562
+    },
+    "test": {
+      "mse": 0.0013072999427095056,
+      "mae": 0.023283040151000023,
+      "rmse": 0.03615660303056007,
+      "r2": 0.9620345830917358,
+      "pixel_error_mean": 95.96761322021484,
+      "pixel_error_std": 95.27632904052734,
+      "pixel_error_median": 62.59227752685547,
+      "pixel_error_90th": 204.08750915527344,
+      "pixel_error_max": 578.0851440429688
+    }
+  },
+  "data_splits": {
+    "train": 539,
+    "val": 77,
+    "test": 155
+  },
+  "image_dimensions": {
+    "width": 3200,
+    "height": 1800
+  }
+}

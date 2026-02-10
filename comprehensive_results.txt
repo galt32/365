@@ -1,0 +1,25 @@
+COMPREHENSIVE COORDINATE MAPPING RESULTS
+================================================================================
+
+PURE GEOMETRIC (Top coords only):
+--------------------------------------------------------------------------------
+Homography (Pure Geometric): 208.32px
+Affine (Pure Geometric): 258.96px
+Polynomial Pure (d=2): 236.63px
+Polynomial Pure (d=3): 224.82px
+
+FULL FEATURES (Top + BBox):
+--------------------------------------------------------------------------------
+Linear Regression (Full): 227.49px
+Polynomial Full (d=2): 210.34px
+Polynomial Full (d=3): 179.48px
+Huber Regression (Robust): 221.30px
+
+NEURAL NETWORKS:
+--------------------------------------------------------------------------------
+Improved MLP (Sigmoid): 92.08px
+Improved MLP (Tanh): 98.24px
+ResNet (Sigmoid): 90.18px
+ResNet (Tanh): 82.96px
+
+BEST: ResNet (Tanh)

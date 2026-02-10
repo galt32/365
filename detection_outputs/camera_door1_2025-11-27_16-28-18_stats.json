@@ -1,0 +1,18 @@
+{
+  "video_name": "camera_door1_2025-11-27_16-28-18",
+  "video_path": "/Users/ng/Downloads/user-download/61/camera_door1_2025-11-27_16-28-18.mp4",
+  "total_frames": 437,
+  "fps": 21,
+  "random_frames": [
+    43,
+    430
+  ],
+  "good_frames": [
+    {
+      "frame_idx": 188,
+      "score": 0.0,
+      "product_count": 25
+    }
+  ],
+  "timestamp": "2026-01-07T18:24:24.775129"
+}
