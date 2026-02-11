@@ -1,0 +1,18 @@
+{
+  "architecture": "SuperGlue-style CoordTransformer",
+  "backbone": "ResNet50 + FPN (ImageNet pretrained)",
+  "gnn_layers": 3,
+  "best_val_px": 22.196355799833935,
+  "test_metrics": {
+    "mean": 21.463680267333984,
+    "std": 53.54203796386719,
+    "median": 11.731776237487793,
+    "p90": 32.83231735229492,
+    "p95": 62.95548629760742,
+    "max": 1113.4266357421875,
+    "r2": 0.9764450986862366
+  },
+  "train_samples": 6847,
+  "val_samples": 1141,
+  "test_samples": 1142
+}
